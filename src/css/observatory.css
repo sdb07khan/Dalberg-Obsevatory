@@ -13,8 +13,22 @@
 /* ---------- Sub-brand bar: re-colour of the theme's .sub-page-nav-wrapper ---------- */
 .sub-page-nav-wrapper.do-subnav {
   --do-pad-x: 8vw;
+  --do-bar-ink: #303030;
+  --do-bar-accent: var(--do-wine, #881946);
+
+  background-color: #f4f4f5;
+  color: var(--do-bar-ink);
+  border-bottom: 1px solid #e2e2e5;
 
   @media (max-width: 768px) { --do-pad-x: 6vw; }
+
+  a { color: var(--do-bar-ink); }
+
+  a.expand-page-nav svg path { stroke: var(--do-bar-ink); }
+
+  @media (max-width: 991px) {
+    .page-nav { background-color: #f4f4f5; }
+  }
 
   /* same side padding and max width as the page sections below, instead of Bootstrap's 1140px container */
   > .container {
@@ -40,7 +54,7 @@
       font-size: 115%;
       font-weight: 400;
       letter-spacing: 0.3px;
-      color: #fff;
+      color: var(--do-bar-ink);
     }
   }
 
@@ -48,17 +62,17 @@
     transition: color 0.2s ease;
 
     &:hover {
-      color: var(--do-pink, #fabed6);
+      color: var(--do-bar-accent);
 
-      &::before { background-color: var(--do-pink, #fabed6); }
+      &::before { background-color: var(--do-bar-accent); }
     }
   }
 
   .page-nav ul li.is-active a {
-    color: var(--do-pink, #fabed6);
+    color: var(--do-bar-accent);
     font-weight: 600;
 
-    &::before { background-color: var(--do-pink, #fabed6); }
+    &::before { background-color: var(--do-bar-accent); }
   }
 }
 
@@ -69,6 +83,8 @@
   --do-pink-soft: #fbcade;
   --do-pink-tint: #fde7f0;
   --do-pink-deep: #f0a6c4;
+  --do-pink-dark: #f2a3c4;   /* Perspectives: darker pink */
+  --do-pink-dark-line: #e07ba6;
   --do-blue: #5073f4;
   --do-blue-soft: #dce3fd;
   --do-blue-deep: #284ac5;
@@ -275,7 +291,7 @@
     cursor: pointer;
     transition: background-color 0.3s ease;
 
-    &.do-card--perspective { --do-card-hover: var(--do-blue-soft); }
+    &.do-card--perspective { --do-card-hover: var(--do-pink-dark); }
 
     .do-card__media {
       overflow: hidden;
@@ -362,7 +378,7 @@
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 
     &.do-tag--provocation { background: var(--do-pink-soft); border-color: var(--do-pink-deep); color: var(--do-wine); }
-    &.do-tag--perspective { background: var(--do-blue-soft); border-color: var(--do-blue); color: var(--do-blue-deep); }
+    &.do-tag--perspective { background: var(--do-pink-dark); border-color: var(--do-pink-dark-line); color: var(--do-wine); }
   }
 
   /* ---------- About: how we work + the two types ---------- */
@@ -392,7 +408,7 @@
     background: #fff;
     box-shadow: var(--do-shadow);
 
-    &.do-type--perspective { border-top-color: var(--do-blue); }
+    &.do-type--perspective { border-top-color: var(--do-pink-dark-line); }
 
     h3 { margin-bottom: 0.5rem; font-size: 150%; }
     p { margin-bottom: 1rem; font-size: 85%; line-height: 1.6; letter-spacing: 0.28px; }
