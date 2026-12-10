@@ -13,22 +13,10 @@
 /* ---------- Sub-brand bar: re-colour of the theme's .sub-page-nav-wrapper ---------- */
 .sub-page-nav-wrapper.do-subnav {
   --do-pad-x: 8vw;
-  --do-bar-ink: #303030;
-  --do-bar-accent: var(--do-wine, #881946);
-
-  background-color: #f4f4f5;
-  color: var(--do-bar-ink);
-  border-bottom: 1px solid #e2e2e5;
+  --do-bar-ink: #fff;
+  --do-bar-accent: var(--do-pink, #fabed6);
 
   @media (max-width: 768px) { --do-pad-x: 6vw; }
-
-  a { color: var(--do-bar-ink); }
-
-  a.expand-page-nav svg path { stroke: var(--do-bar-ink); }
-
-  @media (max-width: 991px) {
-    .page-nav { background-color: #f4f4f5; }
-  }
 
   /* same side padding and max width as the page sections below, instead of Bootstrap's 1140px container */
   > .container {
@@ -417,7 +405,8 @@
   /* ---------- Listing page head ---------- */
   .do-pagehead {
     padding: 3rem var(--do-pad-x) 3.5rem;
-    background: var(--do-pink);
+    background: #fff;
+    border-bottom: 1px solid #e6e6ea;
 
     .do-pagehead__inner { max-width: 1400px; margin: 0 auto; }
     .do-pagehead__title { font-size: 220%; font-weight: 300; line-height: 1.15; margin-bottom: 1rem; @media (max-width: 991px) { font-size: 180%; } }
