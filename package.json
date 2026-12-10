@@ -1,0 +1,14 @@
+{
+  "name": "dalberg-observatory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dalberg Observatory page, local development",
+  "scripts": {
+    "dev": "vite --port 5173 --host localhost",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

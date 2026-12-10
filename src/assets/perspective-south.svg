@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 713" role="img" aria-label="DO Perspectives">
+<rect width="1200" height="713" fill="#5073F4"/>
+<circle cx="820" cy="330" r="340" fill="none" stroke="#284AC5" stroke-width="3" opacity=".7"/>
+<circle cx="820" cy="330" r="290" fill="none" stroke="#284AC5" stroke-width="3" opacity=".9"/>
+<path d="M570 330 a250 250 0 0 1 500 0 z" fill="#8DA3F8"/>
+<circle cx="820" cy="330" r="80" fill="#284AC5"/>
+<text x="56" y="640" font-family="Funnel Display, Arial, sans-serif" font-size="40" font-weight="600" fill="#FFFFFF">DO Perspectives</text>
+</svg>

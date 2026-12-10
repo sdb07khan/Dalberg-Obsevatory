@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 713" role="img" aria-label="DO Provocations">
+<rect width="1200" height="713" fill="#FABED6"/>
+<circle cx="900" cy="420" r="300" fill="none" stroke="#F0A6C4" stroke-width="3" opacity=".7"/>
+<circle cx="900" cy="420" r="250" fill="none" stroke="#F0A6C4" stroke-width="3" opacity=".9"/>
+<path d="M690 420 a210 210 0 0 1 420 0 z" fill="#E695B6"/>
+<circle cx="900" cy="420" r="67" fill="#F0A6C4"/>
+<text x="56" y="640" font-family="Funnel Display, Arial, sans-serif" font-size="40" font-weight="600" fill="#881946">DO Provocations</text>
+</svg>
